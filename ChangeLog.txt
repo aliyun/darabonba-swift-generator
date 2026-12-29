@@ -1,3 +1,7 @@
+2026-12-28 Version: 1.1.1
+1. Include the SDK release version and endpoint source in the User-Agent of generated OpenAPI clients. The new metadata uses OpenAPI Core 1.2.0.
+2. Improve SwiftPM and CocoaPods package generation, including dependency versions and spec filenames, and remove only stale generator-owned podspecs while preserving user-edited files.
+
 2025-05-15 Version: 1.1.0
 1. Resolve method fromMap when value is nil.
 2. Resolve try-catch.

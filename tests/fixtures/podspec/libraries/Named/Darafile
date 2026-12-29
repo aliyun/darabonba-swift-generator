@@ -1,0 +1,14 @@
+{
+  "scope": "vendor",
+  "name": "named",
+  "version": "3.4.5",
+  "main": "./main.dara",
+  "releases": {
+    "swift": "vendor/named:3.4.5"
+  },
+  "swift": {
+    "packageInfo": {
+      "name": "CustomLibrary"
+    }
+  }
+}

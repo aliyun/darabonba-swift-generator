@@ -1,0 +1,16 @@
+{
+  "name": "GatewayPOP",
+  "scope": "alibabacloud",
+  "version": "0.1.4",
+  "main": "./main.tea",
+  "releases": {
+    "swift": "alibabacloud-sdk-swift/alibabacloud-gateway-pop:0.0.1"
+  },
+  "swift": {
+    "clientName": "Client",
+    "packageInfo": {
+      "name": "AlibabacloudGatewayPOP",
+      "github": "https://github.com/alibabacloud-sdk-swift/alibabacloud-gateway-pop"
+    }
+  }
+}

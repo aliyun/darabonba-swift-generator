@@ -1,0 +1,16 @@
+{
+  "name": "EndpointUtil",
+  "scope": "alibabacloud",
+  "version": "0.2.1",
+  "main": "./main.tea",
+  "releases": {
+    "swift": "alibabacloud-sdk-swift/endpoint-util:1.0.0"
+  },
+  "swift": {
+    "clientName": "Client",
+    "packageInfo": {
+      "name": "AlibabacloudEndpointUtil",
+      "github": "https://github.com/alibabacloud-sdk-swift/endpoint-util"
+    }
+  }
+}

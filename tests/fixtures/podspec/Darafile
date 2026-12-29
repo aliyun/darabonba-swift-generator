@@ -1,0 +1,13 @@
+{
+  "scope": "vendor",
+  "name": "consumer",
+  "version": "1.0.0",
+  "main": "./main.dara",
+  "releases": {
+    "swift": "vendor/consumer:4.5.6"
+  },
+  "libraries": {
+    "Library": "vendor:library:*",
+    "Named": "vendor:named:*"
+  }
+}

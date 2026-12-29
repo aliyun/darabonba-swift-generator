@@ -1,0 +1,4 @@
+{
+  "vendor:library:*": "libraries/Library",
+  "vendor:named:*": "libraries/Named"
+}

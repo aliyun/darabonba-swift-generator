@@ -1,0 +1,16 @@
+{
+  "name": "Util",
+  "scope": "darabonba",
+  "version": "0.2.14",
+  "main": "./main.tea",
+  "releases": {
+    "swift": "alibabacloud-sdk-swift/tea-utils:1.0.6"
+  },
+  "swift": {
+    "clientName": "Client",
+    "packageInfo": {
+      "name": "TeaUtils",
+      "github": "https://github.com/alibabacloud-sdk-swift/tea-utils"
+    }
+  }
+}

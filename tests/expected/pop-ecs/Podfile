@@ -1,0 +1,8 @@
+target 'AlibabacloudEcs20140526' do
+  use_frameworks!
+  pod 'TeaUtils',  '~> 1.1.1'
+  pod 'AlibabacloudGatewayPOP',  '~> 0.0.1'
+  pod 'AlibabacloudOpenApi',  '~> 1.2.0'
+  pod 'AlibabaCloudOpenApiUtil',  '~> 1.0.1'
+  pod 'AlibabacloudEndpointUtil',  '~> 1.0.0'
+end
