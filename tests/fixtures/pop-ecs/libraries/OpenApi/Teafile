@@ -1,0 +1,19 @@
+{
+  "name": "OpenApi",
+  "scope": "alibabacloud",
+  "version": "0.3.21",
+  "main": "./main.tea",
+  "releases": {
+    "swift": "alibabacloud-sdk-swift/darabonba-openapi:1.0.7"
+  },
+  "swift": {
+    "clientName": "Client",
+    "packageInfo": {
+      "name": "AlibabacloudOpenApi",
+      "github": "https://github.com/alibabacloud-sdk-swift/darabonba-openapi"
+    }
+  },
+  "libraries": {
+    "Util": "darabonba:Util:*"
+  }
+}

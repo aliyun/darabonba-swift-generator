@@ -1,0 +1,9 @@
+{
+  "scope": "vendor",
+  "name": "library",
+  "version": "2.3.4",
+  "main": "./main.dara",
+  "releases": {
+    "swift": "vendor/library:2.3.4"
+  }
+}

@@ -91,6 +91,7 @@ class Combinator extends CombinatorBase {
   combine(objects = []) {
     const packageInfo = new PackageInfo(this.config, this.dependencies);
     packageInfo.emit(objects);
+    this.registerProduct = Boolean(packageInfo.productCore);
     this.combineObject(objects, 'client');
     this.combineObject(objects, 'model');
   }
@@ -199,7 +200,7 @@ class Combinator extends CombinatorBase {
       if (is.func(node)) {
         this.emitFunc(emitter, node);
       } else if (is.construct(node)) {
-        this.emitConstruct(emitter, node, object.extends.length > 0);
+        this.emitConstruct(emitter, node, object);
       } else if (is.prop(node)) {
         this.emitProp(emitter, node);
       } else if (is.annotation(node)) {
@@ -278,13 +279,18 @@ class Combinator extends CombinatorBase {
 
   }
 
-  emitConstruct(emitter, node, hasExtends) {
+  emitConstruct(emitter, node, object) {
+    const hasExtends = object.extends.length > 0;
     // New Client need try
     emitter.emitln(`public${hasExtends ? ' override ' : ' '}init(${this.resolveFuncParams(node.params)}) throws {`, this.level);
     this.levelUp();
     node.body.forEach(element => {
       this.grammer(emitter, element);
     });
+    if (object.type === 'client' && this.registerProduct) {
+      // The endpoint can be resolved or replaced after super.init.
+      emitter.emitln('AlibabacloudOpenApi.Client.registerProduct(self, version: DarabonbaProductMetadata.version)', this.level);
+    }
     this.levelDown();
     emitter.emitln('}', this.level);
   }

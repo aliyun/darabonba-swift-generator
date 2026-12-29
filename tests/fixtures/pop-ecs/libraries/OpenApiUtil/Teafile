@@ -1,0 +1,16 @@
+{
+  "name": "OpenApiUtil",
+  "scope": "alibabacloud",
+  "version": "0.2.9",
+  "main": "./main.tea",
+  "releases": {
+    "swift": "alibabacloud-sdk-swift/openapi-util:1.0.1"
+  },
+  "swift": {
+    "clientName": "Client",
+    "packageInfo": {
+      "name": "AlibabaCloudOpenApiUtil",
+      "github": "https://github.com/alibabacloud-sdk-swift/openapi-util"
+    }
+  }
+}

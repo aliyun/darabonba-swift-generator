@@ -1,0 +1,26 @@
+{
+  "scope": "alibabacloud",
+  "name": "Ecs20140526",
+  "version": "1.0.84",
+  "main": "./main.tea",
+  "swift": {
+    "clientName": "Client",
+    "packageInfo": {
+      "name": "AlibabacloudEcs20140526",
+      "desc": "Alibaba Cloud Elastic Compute Service (20140526) SDK Library for Swift",
+      "github": "https://github.com/alibabacloud-sdk-swift/ecs-20140526",
+      "author": "Alibaba Cloud SDK",
+      "email": "sdk-team@alibabacloud.com"
+    }
+  },
+  "releases": {
+    "swift": "alibabacloud-sdk-swift/ecs-20140526:5.11.8"
+  },
+  "libraries": {
+    "Util": "darabonba:Util:*",
+    "EndpointUtil": "alibabacloud:EndpointUtil:*",
+    "GatewayClient": "alibabacloud:GatewayPOP:*",
+    "OpenApiUtil": "alibabacloud:OpenApiUtil:*",
+    "OpenApi": "alibabacloud:OpenApi:*"
+  }
+}
